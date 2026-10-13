@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.8
+
+Updated for patch 12.1.5.
+
 ## 1.3.7
 
 Added WoW Forever support.
