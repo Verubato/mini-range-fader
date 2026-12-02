@@ -1,6 +1,6 @@
 # MiniRangeFader - bot reference
 
-Version 1.3.8. Interface versions: 120105, 120100, 16001 (retail Midnight and Classic Beta 1.60).
+Version 1.3.9. Interface versions: 120107, 120105, 120100, 16001 (retail Midnight and Classic Beta 1.60).
 Saved variables: MiniRangeFaderDB (account-wide).
 
 ## What it does
